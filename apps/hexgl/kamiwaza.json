@@ -1,0 +1,13 @@
+{
+  "name": "hexgl",
+  "version": "1.0.0",
+  "source_type": "kamiwaza",
+  "visibility": "public",
+  "description": "Futuristic racing game built with HTML5, JavaScript and WebGL",
+  "risk_tier": 1,
+  "verified": false,
+  "preferred_model_type": null,
+  "env_defaults": {
+    "PUBLIC_URL": "https://localhost:{app_port}"
+  }
+}
